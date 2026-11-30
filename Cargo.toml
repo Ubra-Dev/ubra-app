@@ -43,7 +43,7 @@ gpui_macos = { git = "https://github.com/zed-industries/zed.git", rev = "dc2a339
 gpui_platform = { git = "https://github.com/zed-industries/zed.git", rev = "dc2a339d5d043da448a3f7ddc7c0a85c63864aad", features = ["font-kit", "wayland", "x11"] }
 image = { version = "0.25.1", default-features = false }
 nucleo-matcher = "0.3"
-notify = "8.2"
+notify = "9.0"
 plist = "1"
 smallvec = { version = "1.6", features = ["union", "const_new"] }
 futures-core = "0.3"
@@ -52,7 +52,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 regex = "1"
 raw-window-handle = "0.6.2"
-rusqlite = { version = "0.40.1", features = ["bundled"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
 sha2 = "0.11"
 tempfile = "3"
 tokio = { version = "1", features = ["fs", "io-util", "macros", "net", "process", "rt-multi-thread", "signal", "sync", "time"] }
